@@ -1,4 +1,7 @@
-﻿# contacts-directory-native
+﻿# peoples-native-contacts-app
+
+> **Originally:** `peoples_native`
+
 
 A professional software project built with **React, React Native**.
 
@@ -13,3 +16,4 @@ Install dependencies and follow framework-specific instructions to run locally.
 
 ## License
 See repository for license details.
+
